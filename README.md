@@ -6,6 +6,8 @@ Bitácora de trading de opciones binarias para Windows, compatible con **IQ Opti
 Conectas tu cuenta y la app registra sola cada operación que haces, guarda las velas de alrededor para que
 puedas repasarla después, y te ayuda a llevar un diario y medir tu operativa con estadísticas.
 
+**Sitio web:** [binarytacora.dagam.dev](https://binarytacora.dagam.dev)
+
 > La app **solo lee** tu cuenta: nunca abre, cierra ni modifica operaciones en el broker.
 
 ## Descargar

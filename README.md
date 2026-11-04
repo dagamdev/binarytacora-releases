@@ -69,7 +69,8 @@ La app se actualiza sola: cuando hay una versión nueva te avisa y la instala si
   - muestra el gráfico de cada operación con los colores de velas, indicadores (EMA, SMA, Bollinger, Alligator,
     Parabolic SAR, Fractales) y dibujos que tenías en la plataforma del broker.
 
-  Para conseguirlo escríbeme por Telegram a [@dagamdev](https://t.me/dagamdev).
+  Para conseguirlo escríbeme a [binarytacora@dagam.dev](mailto:binarytacora@dagam.dev) con tu broker y tu ID de
+  usuario (lo ves en **Configuración › Plan**), o por Telegram a [@dagamdev](https://t.me/dagamdev).
 
 ## Privacidad
 
@@ -88,4 +89,5 @@ que tienes abierta. Los brokers no aprueban ni respaldan herramientas de tercero
 
 ---
 
-Este repositorio solo contiene los instaladores. Dudas o problemas: [@dagamdev](https://t.me/dagamdev) en Telegram.
+Este repositorio solo contiene los instaladores. Dudas o problemas:
+[binarytacora@dagam.dev](mailto:binarytacora@dagam.dev) o [@dagamdev](https://t.me/dagamdev) en Telegram.
